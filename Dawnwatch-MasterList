@@ -1,4 +1,4 @@
-#BLACKLEDGER-MASTER2 v6 2026-12-11
+#BLACKLEDGER-MASTER2 v7 2026-12-11
 # Black Ledger master list. Copy this whole file and paste it into Black Ledger > Import / Export > Import master.
 # Name ; severity ; category ; added by ; date ; location ; reason
 # severity: watch | avoid     category: scam | grief | ninja | toxic | other     location: optional, may be empty
